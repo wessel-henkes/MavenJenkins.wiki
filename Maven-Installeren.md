@@ -5,7 +5,7 @@ Je kunt Maven downloaden via deze [link](http://maven.apache.org/download.cgi). 
 * Als het bestand klaar is met downloaden pak de zip uit op een plek die jij handig vindt.
 * Als het bestand is uitgepakt moeten we de path hiervoor zetten dit kun je doen door:
      1. Open System properties.
-        ![Test](https://imgur.com/ljJxZPc)
+        ![Test](Images/Knipsel.png)
      2. Klik op Advanced.
      3. Ga naar Environment Variables
      4. Open Path
