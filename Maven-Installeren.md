@@ -15,3 +15,5 @@ Je kunt Maven downloaden via deze [link](http://maven.apache.org/download.cgi). 
      5. En voeg de path naar de bin map van je Maven hier aan toe(bijvoorbeeld _C:\apache-maven-3.5.2\bin_).
      6. Test of Maven is geïnstalleerd door in je command line **mvn -version** in te voeren.
      ![](https://i.imgur.com/uavz2BR.png)
+
+Volgende pagina: [[https://github.com/wessel-henkes/MavenJenkins/wiki/Eerste-Maven-Project]]
