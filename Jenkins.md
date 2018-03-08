@@ -13,4 +13,5 @@ Jenkins is nu opgestart op je localhost
 5. er word gevraagd om een licence key hierbij word aangegeven waar je deze key kan vinden
 6. valideer met de key en maak een account aan voor jenkins
 
+als het goed is zit je nu op de home page van jenkins
 ![](https://imgur.com/a/GHcVt.png)
