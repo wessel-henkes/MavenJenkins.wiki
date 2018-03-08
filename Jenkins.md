@@ -15,4 +15,4 @@ Jenkins is nu opgestart op je localhost
 
 als het goed is zit je nu op de home page van jenkins
 
-![](https://imgur.com/a/GHcVt.png)
+![](https://imgur.com/gisUssc.png)
