@@ -6,4 +6,4 @@ Download jenkins op https://jenkins.io/download/
 ```
 java -jar jenkins.war --httpPort=portnummer
 ```
-![](https://imgur.com/jCcCVl3)
+![](https://imgur.com/jCcCVl3.png)
