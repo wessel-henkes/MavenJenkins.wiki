@@ -14,4 +14,5 @@ Jenkins is nu opgestart op je localhost
 6. valideer met de key en maak een account aan voor jenkins
 
 als het goed is zit je nu op de home page van jenkins
+
 ![](https://imgur.com/a/GHcVt.png)
