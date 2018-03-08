@@ -7,3 +7,10 @@ Download jenkins op https://jenkins.io/download/
 java -jar jenkins.war --httpPort=portnummer
 ```
 ![](https://imgur.com/jCcCVl3.png)
+
+Jenkins is nu opgestart op je localhost 
+4. open je browser en ga naar de localhost waar jenkins op draait 
+5. er word gevraagd om een licence key hierbij word aangegeven waar je deze key kan vinden
+6. valideer met de key en maak een account aan voor jenkins
+
+![](https://imgur.com/a/GHcVt.png)
